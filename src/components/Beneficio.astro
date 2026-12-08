@@ -1,0 +1,45 @@
+---
+// Beneficio.astro · Componente reutilizable con props
+const { icono, titulo, texto } = Astro.props;
+---
+
+<article class="beneficio">
+  <div class="icono" aria-hidden="true">{icono}</div>
+  <h3>{titulo}</h3>
+  <p>{texto}</p>
+</article>
+
+<style>
+  .beneficio {
+    background: var(--tarjeta);
+    border-radius: var(--radio);
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(46, 42, 38, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.2s;
+  }
+
+  .beneficio:hover {
+    transform: translateY(-4px);
+  }
+
+  .icono {
+    font-size: 2.4rem;
+    line-height: 1;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--principal);
+  }
+
+  p {
+    margin: 0;
+    color: var(--suave);
+    font-size: 0.95rem;
+  }
+</style>

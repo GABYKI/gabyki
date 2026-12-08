@@ -1,0 +1,81 @@
+---
+// nosotros.astro · Página "Nosotros" → ruta "/nosotros"
+import Layout from "../layouts/Layout.astro";
+import Beneficio from "../components/Beneficio.astro";
+---
+
+<Layout
+  titulo="Nosotros"
+  descripcion="Conoce la historia y los valores de Tienda Austro, artesanías del Austro ecuatoriano"
+>
+  <section class="intro">
+    <h1>Nosotros</h1>
+    <p class="lead">
+      Tienda Austro nace en Cuenca para conectar a artesanos del Austro ecuatoriano
+      con personas que valoran el trabajo hecho a mano, las técnicas ancestrales y
+      los materiales locales. Cada pieza cuenta una historia de oficio y territorio.
+    </p>
+  </section>
+
+  <section class="beneficios">
+    <h2>¿Por qué elegirnos?</h2>
+    <div class="grilla-beneficios">
+      <Beneficio
+        icono="🧵"
+        titulo="Hecho a mano"
+        texto="Trabajamos con talleres familiares de Sígsig, Chordeleg, Gualaceo y Cuenca. Cada pieza es única."
+      />
+      <Beneficio
+        icono="🌱"
+        titulo="Materiales locales"
+        texto="Paja toquilla, cerámica, plata, lana y tagua provenientes de la región del Austro."
+      />
+      <Beneficio
+        icono="🤝"
+        titulo="Comercio justo"
+        texto="Precios justos para el artesano y trazabilidad clara de cada producto que vendemos."
+      />
+    </div>
+  </section>
+
+  <section class="historia">
+    <h2>Nuestra historia</h2>
+    <p>
+      Empezamos como un proyecto académico de Diseño Web en el ITSP Sudamericano.
+      Hoy buscamos ser un puente entre el patrimonio cultural del Austro y quienes
+      quieren llevar a casa un recuerdo auténtico de Ecuador.
+    </p>
+  </section>
+</Layout>
+
+<style>
+  .intro {
+    margin-bottom: 40px;
+  }
+
+  .lead {
+    font-size: 1.15rem;
+    color: var(--suave);
+    max-width: 680px;
+  }
+
+  .beneficios {
+    margin-bottom: 48px;
+  }
+
+  .beneficios h2,
+  .historia h2 {
+    margin-bottom: 20px;
+  }
+
+  .grilla-beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 24px;
+  }
+
+  .historia p {
+    color: var(--suave);
+    max-width: 680px;
+  }
+</style>
